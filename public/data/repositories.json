@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-11-28T07:49:18.627Z",
+  "generatedAt": "2026-11-28T20:12:32.366Z",
   "query": "pull_request_target path:.github/workflows in:file -fork:true",
   "scanMode": "limited",
   "scanMinutesRequested": null,
-  "scanStartedAt": "2026-11-28T07:48:42.014Z",
-  "scanElapsedSeconds": 1145,
+  "scanStartedAt": "2026-11-28T20:11:54.376Z",
+  "scanElapsedSeconds": 1104,
   "searchElapsedSeconds": 0,
   "totalCount": 106240,
   "incompleteResults": false,
-  "retrievedFileCount": 606,
+  "retrievedFileCount": 609,
   "searchResultLimit": 1000,
   "searchResultLimitReached": true,
   "searchRequestCount": 10,
@@ -16,17 +16,17 @@
   "shardTotalCount": null,
   "cappedShardCount": null,
   "shards": [],
-  "repositoryCount": 594,
+  "repositoryCount": 596,
   "repositories": [
     {
       "fullName": "github/spec-kit",
       "url": "https://github.com/github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 152413,
+      "stars": 152653,
       "language": "Python",
       "defaultBranch": "main",
       "pushedAt": "2026-11-26T21:54:22Z",
-      "updatedAt": "2026-11-28T07:48:24Z",
+      "updatedAt": "2026-11-28T20:04:35Z",
       "fork": false,
       "files": [
         {
@@ -39,16 +39,16 @@
       "fullName": "apache/superset",
       "url": "https://github.com/apache/superset",
       "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
-      "stars": 75714,
+      "stars": 75724,
       "language": "Python",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-28T07:14:53Z",
-      "updatedAt": "2026-11-28T07:22:13Z",
+      "pushedAt": "2026-11-28T19:17:55Z",
+      "updatedAt": "2026-11-28T18:03:59Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/label-merge-conflicts.yml",
-          "url": "https://github.com/apache/superset/blob/9969fe9672e347a6b9d98c8297b88996bd4d85fa/.github/workflows/label-merge-conflicts.yml"
+          "url": "https://github.com/apache/superset/blob/7819e820acbdf049c315fed1458adae99dde641a/.github/workflows/label-merge-conflicts.yml"
         }
       ]
     },
@@ -56,11 +56,11 @@
       "fullName": "protocolbuffers/protobuf",
       "url": "https://github.com/protocolbuffers/protobuf",
       "description": "Protocol Buffers - Google's data interchange format",
-      "stars": 72213,
+      "stars": 72211,
       "language": "C++",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T10:09:53Z",
-      "updatedAt": "2026-11-28T04:48:47Z",
+      "pushedAt": "2026-11-28T10:08:32Z",
+      "updatedAt": "2026-11-28T20:00:44Z",
       "fork": false,
       "files": [
         {
@@ -73,16 +73,16 @@
       "fullName": "scikit-learn/scikit-learn",
       "url": "https://github.com/scikit-learn/scikit-learn",
       "description": "scikit-learn: machine learning in Python",
-      "stars": 68341,
+      "stars": 68352,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T20:31:06Z",
-      "updatedAt": "2026-11-28T07:43:43Z",
+      "pushedAt": "2026-11-28T17:22:44Z",
+      "updatedAt": "2026-11-28T20:05:53Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/cuda-label-remover.yml",
-          "url": "https://github.com/scikit-learn/scikit-learn/blob/8fb0da7eae574949345276f4923091945e34efc3/.github/workflows/cuda-label-remover.yml"
+          "url": "https://github.com/scikit-learn/scikit-learn/blob/fc603cdfb7d5cd601cbd075165626d102c8af226/.github/workflows/cuda-label-remover.yml"
         }
       ]
     },
@@ -90,16 +90,16 @@
       "fullName": "ReactiveX/RxJava",
       "url": "https://github.com/ReactiveX/RxJava",
       "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.",
-      "stars": 48146,
+      "stars": 48145,
       "language": "Java",
       "defaultBranch": "4.x",
-      "pushedAt": "2026-11-25T15:53:24Z",
-      "updatedAt": "2026-11-26T08:05:12Z",
+      "pushedAt": "2026-11-28T19:03:11Z",
+      "updatedAt": "2026-11-28T18:51:24Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/compute-entropy.py",
-          "url": "https://github.com/ReactiveX/RxJava/blob/317ce3607cdab21aed03d5b0c11dfc978aea1548/.github/workflows/compute-entropy.py"
+          "url": "https://github.com/ReactiveX/RxJava/blob/4f0f68c725e1f4e431fe88dc74cc65f4158c5d46/.github/workflows/compute-entropy.py"
         }
       ]
     },
@@ -107,11 +107,11 @@
       "fullName": "deepspeedai/DeepSpeed",
       "url": "https://github.com/deepspeedai/DeepSpeed",
       "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
-      "stars": 43369,
+      "stars": 43374,
       "language": "Python",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-28T06:04:24Z",
-      "updatedAt": "2026-11-28T02:52:52Z",
+      "pushedAt": "2026-11-28T11:35:37Z",
+      "updatedAt": "2026-11-28T17:54:54Z",
       "fork": false,
       "files": [
         {
@@ -124,11 +124,11 @@
       "fullName": "hashicorp/vault",
       "url": "https://github.com/hashicorp/vault",
       "description": "A tool for secrets management, encryption as a service, and privileged access management",
-      "stars": 36569,
+      "stars": 36575,
       "language": "Go",
       "defaultBranch": "main",
       "pushedAt": "2026-11-25T22:02:24Z",
-      "updatedAt": "2026-11-28T00:30:51Z",
+      "updatedAt": "2026-11-28T18:09:00Z",
       "fork": false,
       "files": [
         {
@@ -141,16 +141,16 @@
       "fullName": "netty/netty",
       "url": "https://github.com/netty/netty",
       "description": "Netty project - an event-driven asynchronous network application framework",
-      "stars": 35070,
+      "stars": 35069,
       "language": "Java",
       "defaultBranch": "4.2",
-      "pushedAt": "2026-11-27T19:51:38Z",
-      "updatedAt": "2026-11-27T03:26:04Z",
+      "pushedAt": "2026-11-28T15:08:17Z",
+      "updatedAt": "2026-11-28T17:36:44Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/autoport-41.yml",
-          "url": "https://github.com/netty/netty/blob/8edc19ec545a6624af7df6e298cade5cced1d050/.github/workflows/autoport-41.yml"
+          "url": "https://github.com/netty/netty/blob/7269930b99c680e7a4bac1675f99c8ddffee47b5/.github/workflows/autoport-41.yml"
         }
       ]
     },
@@ -158,11 +158,11 @@
       "fullName": "onyx-dot-app/onyx",
       "url": "https://github.com/onyx-dot-app/onyx",
       "description": "Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-      "stars": 33585,
+      "stars": 33591,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:23:49Z",
-      "updatedAt": "2026-11-28T06:39:56Z",
+      "pushedAt": "2026-11-28T14:06:30Z",
+      "updatedAt": "2026-11-28T20:10:26Z",
       "fork": false,
       "files": [
         {
@@ -175,16 +175,16 @@
       "fullName": "ruby/ruby",
       "url": "https://github.com/ruby/ruby",
       "description": "The Ruby Programming Language",
-      "stars": 23866,
+      "stars": 23872,
       "language": "Ruby",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-28T07:18:21Z",
-      "updatedAt": "2026-11-28T06:07:58Z",
+      "pushedAt": "2026-11-28T19:51:29Z",
+      "updatedAt": "2026-11-28T17:58:37Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/labeler.yml",
-          "url": "https://github.com/ruby/ruby/blob/336ffbb08a51dfa9815f0f32b136ca2980b683d8/.github/workflows/labeler.yml"
+          "url": "https://github.com/ruby/ruby/blob/f06eafc5472b7a188a6cbc987d5d91bf881ec04b/.github/workflows/labeler.yml"
         }
       ]
     },
@@ -192,16 +192,16 @@
       "fullName": "cube-js/cube",
       "url": "https://github.com/cube-js/cube",
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-      "stars": 21307,
+      "stars": 21312,
       "language": "Rust",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-28T06:10:26Z",
-      "updatedAt": "2026-11-27T18:00:22Z",
+      "pushedAt": "2026-11-28T16:21:46Z",
+      "updatedAt": "2026-11-28T18:38:51Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pr.yml",
-          "url": "https://github.com/cube-js/cube/blob/870b2c29bbd376ea212155297857dbe11efa823b/.github/workflows/pr.yml"
+          "url": "https://github.com/cube-js/cube/blob/47b14525088499c3045503ac7e65ee214ad60ca3/.github/workflows/pr.yml"
         }
       ]
     },
@@ -213,7 +213,7 @@
       "language": "C++",
       "defaultBranch": "main",
       "pushedAt": "2026-11-25T13:21:37Z",
-      "updatedAt": "2026-11-27T16:18:56Z",
+      "updatedAt": "2026-11-28T10:56:24Z",
       "fork": false,
       "files": [
         {
@@ -226,11 +226,11 @@
       "fullName": "MonoGame/MonoGame",
       "url": "https://github.com/MonoGame/MonoGame",
       "description": "One framework for creating powerful cross-platform games.",
-      "stars": 14684,
+      "stars": 14682,
       "language": "C#",
       "defaultBranch": "develop",
       "pushedAt": "2026-11-27T20:36:46Z",
-      "updatedAt": "2026-11-28T02:17:53Z",
+      "updatedAt": "2026-11-28T14:21:13Z",
       "fork": false,
       "files": [
         {
@@ -243,11 +243,11 @@
       "fullName": "go-swagger/go-swagger",
       "url": "https://github.com/go-swagger/go-swagger",
       "description": "Swagger 2.0 implementation for go",
-      "stars": 10009,
+      "stars": 10008,
       "language": "Go",
       "defaultBranch": "master",
       "pushedAt": "2026-11-27T16:33:24Z",
-      "updatedAt": "2026-11-27T18:28:09Z",
+      "updatedAt": "2026-11-28T14:35:38Z",
       "fork": false,
       "files": [
         {
@@ -264,7 +264,7 @@
       "language": "Go",
       "defaultBranch": "main",
       "pushedAt": "2026-11-24T19:37:53Z",
-      "updatedAt": "2026-11-27T21:57:58Z",
+      "updatedAt": "2026-11-28T18:43:12Z",
       "fork": false,
       "files": [
         {
@@ -297,7 +297,7 @@
       "stars": 6073,
       "language": "C#",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T23:52:06Z",
+      "pushedAt": "2026-11-28T09:19:13Z",
       "updatedAt": "2026-11-28T02:16:08Z",
       "fork": false,
       "files": [
@@ -328,11 +328,11 @@
       "fullName": "serverless-dns/serverless-dns",
       "url": "https://github.com/serverless-dns/serverless-dns",
       "description": "The RethinkDNS resolver that deploys to Cloudflare Workers, Deno Deploy, Fastly, and Fly.io",
-      "stars": 3855,
+      "stars": 3853,
       "language": "JavaScript",
       "defaultBranch": "main",
       "pushedAt": "2026-05-06T00:05:26Z",
-      "updatedAt": "2026-11-27T03:41:17Z",
+      "updatedAt": "2026-11-28T15:47:30Z",
       "fork": false,
       "files": [
         {
@@ -348,7 +348,7 @@
       "stars": 3376,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:03:18Z",
+      "pushedAt": "2026-11-28T20:02:55Z",
       "updatedAt": "2026-11-27T11:29:47Z",
       "fork": false,
       "files": [
@@ -433,13 +433,13 @@
       "stars": 2239,
       "language": "Rust",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-26T12:40:29Z",
+      "pushedAt": "2026-11-28T16:05:48Z",
       "updatedAt": "2026-11-27T22:06:51Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/dependabot.txt",
-          "url": "https://github.com/xremap/xremap/blob/ff15fc40a6eb7d6d44c32fd323515025af77e043/.github/workflows/dependabot.txt"
+          "url": "https://github.com/xremap/xremap/blob/0f4a6236142dbf15a95be7d477631bcfc607c7cb/.github/workflows/dependabot.txt"
         }
       ]
     },
@@ -451,7 +451,7 @@
       "language": "Go",
       "defaultBranch": "master",
       "pushedAt": "2026-11-25T21:00:48Z",
-      "updatedAt": "2026-11-26T06:31:53Z",
+      "updatedAt": "2026-11-28T17:53:58Z",
       "fork": false,
       "files": [
         {
@@ -481,16 +481,16 @@
       "fullName": "RayLabsHQ/gitea-mirror",
       "url": "https://github.com/RayLabsHQ/gitea-mirror",
       "description": "Gitea Mirror auto-syncs GitHub repos to your self-hosted Gitea/Forgejo, with a sleek Web UI and easy Docker deployment.",
-      "stars": 1551,
+      "stars": 1553,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:44:29Z",
-      "updatedAt": "2026-11-27T19:41:04Z",
+      "pushedAt": "2026-11-28T18:45:02Z",
+      "updatedAt": "2026-11-28T16:17:52Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/README.md",
-          "url": "https://github.com/RayLabsHQ/gitea-mirror/blob/c22e417eb12a2b075e486156eca15ff2b0ad93fb/.github/workflows/README.md"
+          "url": "https://github.com/RayLabsHQ/gitea-mirror/blob/e04b9e7b717dde5d2909a53723fbc1f61983fa1b/.github/workflows/README.md"
         }
       ]
     },
@@ -536,7 +536,7 @@
       "language": "Go",
       "defaultBranch": "master",
       "pushedAt": "2026-11-27T22:27:20Z",
-      "updatedAt": "2026-11-27T07:47:41Z",
+      "updatedAt": "2026-11-28T19:26:10Z",
       "fork": false,
       "files": [
         {
@@ -636,33 +636,16 @@
       "fullName": "learningequality/kolibri",
       "url": "https://github.com/learningequality/kolibri",
       "description": "Kolibri Learning Platform: the offline app for universal education",
-      "stars": 1192,
+      "stars": 1193,
       "language": "Python",
       "defaultBranch": "develop",
       "pushedAt": "2026-11-26T03:42:31Z",
-      "updatedAt": "2026-11-26T19:54:00Z",
+      "updatedAt": "2026-11-28T09:03:11Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/automation.yml",
           "url": "https://github.com/learningequality/kolibri/blob/758605b764b04d41d5270165cab714ddd441b78a/.github/workflows/automation.yml"
-        }
-      ]
-    },
-    {
-      "fullName": "isaacs/sax-js",
-      "url": "https://github.com/isaacs/sax-js",
-      "description": "A sax style parser for JS",
-      "stars": 1157,
-      "language": "JavaScript",
-      "defaultBranch": "main",
-      "pushedAt": "2026-07-24T18:50:27Z",
-      "updatedAt": "2026-11-04T12:17:41Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/ci.yml",
-          "url": "https://github.com/isaacs/sax-js/blob/961ceeefcc5186005466f2085aeb36f31b161e37/.github/workflows/ci.yml"
         }
       ]
     },
@@ -704,11 +687,11 @@
       "fullName": "cBioPortal/cbioportal",
       "url": "https://github.com/cBioPortal/cbioportal",
       "description": "cBioPortal for Cancer Genomics",
-      "stars": 1070,
+      "stars": 1069,
       "language": "Java",
       "defaultBranch": "master",
       "pushedAt": "2026-11-26T01:06:42Z",
-      "updatedAt": "2026-11-26T12:14:31Z",
+      "updatedAt": "2026-11-28T20:05:48Z",
       "fork": false,
       "files": [
         {
@@ -738,16 +721,16 @@
       "fullName": "RoboSats/robosats",
       "url": "https://github.com/RoboSats/robosats",
       "description": "A simple and private bitcoin exchange",
-      "stars": 1053,
+      "stars": 1054,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:04:00Z",
-      "updatedAt": "2026-11-27T23:30:53Z",
+      "pushedAt": "2026-11-28T15:06:29Z",
+      "updatedAt": "2026-11-28T17:39:02Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/AGENTS.md",
-          "url": "https://github.com/RoboSats/robosats/blob/eda2acb737f6711ad44cec0b336b371e3b956a4c/.github/workflows/AGENTS.md"
+          "url": "https://github.com/RoboSats/robosats/blob/02d27f1a112b2ff2b5a7c5945bdb66694ffd14cd/.github/workflows/AGENTS.md"
         }
       ]
     },
@@ -775,13 +758,13 @@
       "stars": 1042,
       "language": "TypeScript",
       "defaultBranch": "develop",
-      "pushedAt": "2026-11-28T04:03:36Z",
+      "pushedAt": "2026-11-28T19:17:24Z",
       "updatedAt": "2026-11-19T20:31:09Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/manual-test-plan-videos.yml",
-          "url": "https://github.com/forcedotcom/salesforcedx-vscode/blob/7f68a5315bcf1fcc3c506e336a881f8b8a2c1bee/.github/workflows/manual-test-plan-videos.yml"
+          "url": "https://github.com/forcedotcom/salesforcedx-vscode/blob/c83ccb5a63322259491e7e1f1b84b27ea8e19bb5/.github/workflows/manual-test-plan-videos.yml"
         }
       ]
     },
@@ -789,16 +772,16 @@
       "fullName": "ling-stack-org/ling-stack",
       "url": "https://github.com/ling-stack-org/ling-stack",
       "description": "Local-first AI teammate workspace. Bring your own models and keep project conversations, tool approvals, and results together.",
-      "stars": 983,
+      "stars": 985,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:39:48Z",
-      "updatedAt": "2026-11-17T21:29:37Z",
+      "pushedAt": "2026-11-28T20:05:21Z",
+      "updatedAt": "2026-11-28T19:00:37Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/full-ci-label.yml",
-          "url": "https://github.com/ling-stack-org/ling-stack/blob/1d3ca9a1db4f259e3fc5607831891e450e60c5bd/.github/workflows/full-ci-label.yml"
+          "url": "https://github.com/ling-stack-org/ling-stack/blob/ef254bf987c45b9462c9231373ba30fed066ef0c/.github/workflows/full-ci-label.yml"
         }
       ]
     },
@@ -809,13 +792,13 @@
       "stars": 805,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:45:36Z",
+      "pushedAt": "2026-11-28T11:54:01Z",
       "updatedAt": "2026-11-28T03:19:26Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pr.yml",
-          "url": "https://github.com/npmgraph/npmgraph/blob/d5ba4535dbae33b3d8a38976a19e0bc4fc6ca9f0/.github/workflows/pr.yml"
+          "url": "https://github.com/npmgraph/npmgraph/blob/6f0fbf99786cfb7f4c66098d839a59b2420b1e81/.github/workflows/pr.yml"
         }
       ]
     },
@@ -840,11 +823,11 @@
       "fullName": "UKGovernmentBEIS/inspect_evals",
       "url": "https://github.com/UKGovernmentBEIS/inspect_evals",
       "description": "Collection of evals for Inspect AI",
-      "stars": 761,
+      "stars": 762,
       "language": "Python",
       "defaultBranch": "main",
       "pushedAt": "2026-11-26T06:03:44Z",
-      "updatedAt": "2026-11-27T22:51:34Z",
+      "updatedAt": "2026-11-28T08:08:44Z",
       "fork": false,
       "files": [
         {
@@ -860,13 +843,13 @@
       "stars": 761,
       "language": "Java",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T21:35:20Z",
+      "pushedAt": "2026-11-28T15:14:32Z",
       "updatedAt": "2026-11-26T21:19:13Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/doc-bot.md",
-          "url": "https://github.com/vaadin/flow/blob/0b0bb776295f860dec61149b157ae6b6ba5f6ae3/.github/workflows/doc-bot.md"
+          "url": "https://github.com/vaadin/flow/blob/e23aabe377ca2d3599551b972ed696b8054436a0/.github/workflows/doc-bot.md"
         }
       ]
     },
@@ -959,16 +942,16 @@
       "fullName": "GregTechCEu/GregTech-Modern",
       "url": "https://github.com/GregTechCEu/GregTech-Modern",
       "description": "GregTech CE Unofficial for modern versions",
-      "stars": 590,
+      "stars": 589,
       "language": "Java",
       "defaultBranch": "1.20.1",
-      "pushedAt": "2026-11-28T06:14:39Z",
-      "updatedAt": "2026-11-25T23:24:41Z",
+      "pushedAt": "2026-11-28T11:33:10Z",
+      "updatedAt": "2026-11-28T09:29:15Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/labeler.yml",
-          "url": "https://github.com/GregTechCEu/GregTech-Modern/blob/078f6feedfe47ab3c36ff0ae17e056978bffc05c/.github/workflows/labeler.yml"
+          "url": "https://github.com/GregTechCEu/GregTech-Modern/blob/e2b40991fa2c0a6a86653b3ce7a3a42539397258/.github/workflows/labeler.yml"
         }
       ]
     },
@@ -1027,11 +1010,11 @@
       "fullName": "php-debugger/php-debugger",
       "url": "https://github.com/php-debugger/php-debugger",
       "description": "Agentic zero-overhead debugging for PHP",
-      "stars": 521,
+      "stars": 520,
       "language": "PHP",
       "defaultBranch": "main",
       "pushedAt": "2026-11-21T07:48:19Z",
-      "updatedAt": "2026-11-28T00:16:19Z",
+      "updatedAt": "2026-11-28T17:33:52Z",
       "fork": false,
       "files": [
         {
@@ -1061,16 +1044,16 @@
       "fullName": "strawberry-graphql/strawberry-django",
       "url": "https://github.com/strawberry-graphql/strawberry-django",
       "description": "Strawberry GraphQL Django extension",
-      "stars": 504,
+      "stars": 505,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-23T17:25:19Z",
-      "updatedAt": "2026-11-09T18:44:20Z",
+      "pushedAt": "2026-11-28T13:18:08Z",
+      "updatedAt": "2026-11-28T15:21:04Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pr.yml",
-          "url": "https://github.com/strawberry-graphql/strawberry-django/blob/d4e34cbc1e1f232eb3240f2a8aef882fa3b2da30/.github/workflows/pr.yml"
+          "url": "https://github.com/strawberry-graphql/strawberry-django/blob/062c859c6b5408f84646b87a9295b8951ef5287e/.github/workflows/pr.yml"
         }
       ]
     },
@@ -1115,7 +1098,7 @@
       "stars": 422,
       "language": "Kotlin",
       "defaultBranch": "develop",
-      "pushedAt": "2026-11-26T12:03:51Z",
+      "pushedAt": "2026-11-28T11:58:26Z",
       "updatedAt": "2026-11-25T20:30:55Z",
       "fork": false,
       "files": [
@@ -1129,16 +1112,16 @@
       "fullName": "getnora-io/nora",
       "url": "https://github.com/getnora-io/nora",
       "description": "Self-hosted artifact registry and pull-through cache in one binary. 18 formats: Docker/OCI, Maven, npm, PyPI, Cargo, Go, Raw, RubyGems, Terraform, Ansible Galaxy, NuGet, Pub, Conan, CPAN, Composer, RPM, Debian/APT, Hugging Face. No database, under 20 MB RAM idle, supply-chain curation built in.",
-      "stars": 418,
+      "stars": 421,
       "language": "Rust",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:44:42Z",
-      "updatedAt": "2026-11-28T01:59:48Z",
+      "pushedAt": "2026-11-28T16:20:11Z",
+      "updatedAt": "2026-11-28T14:13:05Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/auto-reland.yml",
-          "url": "https://github.com/getnora-io/nora/blob/10b51412556029ebfa19cdaa649eb9e94457acf2/.github/workflows/auto-reland.yml"
+          "url": "https://github.com/getnora-io/nora/blob/13b157832444200a6139912d188245bd9a8ab64f/.github/workflows/auto-reland.yml"
         }
       ]
     },
@@ -1166,34 +1149,17 @@
       "stars": 414,
       "language": "C++",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-27T21:55:15Z",
+      "pushedAt": "2026-11-28T20:02:59Z",
       "updatedAt": "2026-11-27T12:13:00Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pull-request.disabled",
-          "url": "https://github.com/chaos-polymtl/lethe/blob/a8775ce33c956e2376de09e890b6ed5a2734b08a/.github/workflows/pull-request.disabled"
+          "url": "https://github.com/chaos-polymtl/lethe/blob/c5d222db5906dc0b2c95dccbe92649cdbcc98461/.github/workflows/pull-request.disabled"
         },
         {
           "path": ".github/workflows/self_hosted_runners.bkup",
-          "url": "https://github.com/chaos-polymtl/lethe/blob/a8775ce33c956e2376de09e890b6ed5a2734b08a/.github/workflows/self_hosted_runners.bkup"
-        }
-      ]
-    },
-    {
-      "fullName": "open-telemetry/opentelemetry-erlang",
-      "url": "https://github.com/open-telemetry/opentelemetry-erlang",
-      "description": "OpenTelemetry Erlang SDK",
-      "stars": 410,
-      "language": "Erlang",
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-25T21:54:20Z",
-      "updatedAt": "2026-11-24T08:47:16Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/labeler.yml",
-          "url": "https://github.com/open-telemetry/opentelemetry-erlang/blob/079fbf4eb685015389329baa3ba9fb7ae4e3b3f3/.github/workflows/labeler.yml"
+          "url": "https://github.com/chaos-polymtl/lethe/blob/c5d222db5906dc0b2c95dccbe92649cdbcc98461/.github/workflows/self_hosted_runners.bkup"
         }
       ]
     },
@@ -1221,13 +1187,13 @@
       "stars": 369,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T06:42:32Z",
+      "pushedAt": "2026-11-28T19:53:23Z",
       "updatedAt": "2026-11-27T20:52:44Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/openlore-review.yml.example",
-          "url": "https://github.com/clay-good/OpenLore/blob/23cf14c22242dfa11af8cd6c3a5e09b175c341bb/.github/workflows/openlore-review.yml.example"
+          "url": "https://github.com/clay-good/OpenLore/blob/37d16a4d67e6412bb2d279e5af4bf275ea98c644/.github/workflows/openlore-review.yml.example"
         }
       ]
     },
@@ -1235,11 +1201,11 @@
       "fullName": "zetavg/Inventory",
       "url": "https://github.com/zetavg/Inventory",
       "description": "An RFID asset management app for home or businesses.",
-      "stars": 364,
+      "stars": 363,
       "language": "TypeScript",
       "defaultBranch": "main",
       "pushedAt": "2026-02-18T20:57:53Z",
-      "updatedAt": "2026-11-14T22:59:58Z",
+      "updatedAt": "2026-11-28T13:59:00Z",
       "fork": false,
       "files": [
         {
@@ -1289,7 +1255,7 @@
       "stars": 340,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T15:54:46Z",
+      "pushedAt": "2026-11-28T14:18:35Z",
       "updatedAt": "2026-11-27T03:24:28Z",
       "fork": false,
       "files": [
@@ -1340,13 +1306,13 @@
       "stars": 322,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T11:07:14Z",
+      "pushedAt": "2026-11-28T11:06:31Z",
       "updatedAt": "2026-11-18T12:23:39Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pr-ee-ownership-check.yml",
-          "url": "https://github.com/onyx-dot-app/onyx-foss/blob/293a2486ba4439a425415a22933aa3f8ddb3b761/.github/workflows/pr-ee-ownership-check.yml"
+          "url": "https://github.com/onyx-dot-app/onyx-foss/blob/660da5fdb8120e938b395cec9cb07f89d9456605/.github/workflows/pr-ee-ownership-check.yml"
         }
       ]
     },
@@ -1473,11 +1439,11 @@
       "fullName": "imbue-ai/sculptor",
       "url": "https://github.com/imbue-ai/sculptor",
       "description": "Build product with grounded, parallel coding agents.",
-      "stars": 286,
+      "stars": 288,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T15:04:24Z",
-      "updatedAt": "2026-11-24T23:36:25Z",
+      "pushedAt": "2026-11-28T14:26:01Z",
+      "updatedAt": "2026-11-28T12:47:31Z",
       "fork": false,
       "files": [
         {
@@ -1596,11 +1562,11 @@
       "fullName": "JasonDsouza212/free-hit",
       "url": "https://github.com/JasonDsouza212/free-hit",
       "description": "🏏Free-Hit is an application that is used to search for Free tools that are both free 🆓 and helpful for our needs. Don't forget to 🌟 this repository",
-      "stars": 236,
+      "stars": 235,
       "language": "JavaScript",
       "defaultBranch": "main",
       "pushedAt": "2026-11-24T11:03:06Z",
-      "updatedAt": "2026-11-20T09:37:36Z",
+      "updatedAt": "2026-11-28T13:36:25Z",
       "fork": false,
       "files": [
         {
@@ -1650,7 +1616,7 @@
       "stars": 210,
       "language": "Go",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T03:22:38Z",
+      "pushedAt": "2026-11-28T11:23:06Z",
       "updatedAt": "2026-11-14T08:15:05Z",
       "fork": false,
       "files": [
@@ -1664,11 +1630,11 @@
       "fullName": "nfse-nacional/nfse-php",
       "url": "https://github.com/nfse-nacional/nfse-php",
       "description": " NFS-e Nacional PHP SDK",
-      "stars": 205,
+      "stars": 206,
       "language": "PHP",
       "defaultBranch": "main",
       "pushedAt": "2026-11-26T14:43:08Z",
-      "updatedAt": "2026-11-27T18:01:23Z",
+      "updatedAt": "2026-11-28T19:43:56Z",
       "fork": false,
       "files": [
         {
@@ -1708,6 +1674,23 @@
         {
           "path": ".github/workflows/main.yml",
           "url": "https://github.com/linuxmint/cinnamon-spices-desklets/blob/6808930e55e772a92ded9bb64dc1ea328a9c1935/.github/workflows/main.yml"
+        }
+      ]
+    },
+    {
+      "fullName": "UTSAVS26/PyVerse",
+      "url": "https://github.com/UTSAVS26/PyVerse",
+      "description": "PyVerse is an open-source collection of diverse Python projects, tools, and scripts, ranging from beginner to advanced, across various domains like machine learning, web development, and automation.",
+      "stars": 200,
+      "language": "Jupyter Notebook",
+      "defaultBranch": "main",
+      "pushedAt": "2025-09-28T02:27:08Z",
+      "updatedAt": "2026-11-26T01:43:52Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/post-merge-cleanup,yml",
+          "url": "https://github.com/UTSAVS26/PyVerse/blob/8abd0a0a49609facbf4781ecc0b7f37dd20e7378/.github/workflows/post-merge-cleanup,yml"
         }
       ]
     },
@@ -1769,7 +1752,7 @@
       "stars": 164,
       "language": "JavaScript",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-25T15:11:28Z",
+      "pushedAt": "2026-11-28T19:57:44Z",
       "updatedAt": "2026-11-24T17:32:25Z",
       "fork": false,
       "files": [
@@ -1786,7 +1769,7 @@
       "stars": 161,
       "language": "PHP",
       "defaultBranch": "production",
-      "pushedAt": "2026-11-27T08:40:58Z",
+      "pushedAt": "2026-11-28T08:23:16Z",
       "updatedAt": "2026-11-14T23:25:01Z",
       "fork": false,
       "files": [
@@ -1814,6 +1797,23 @@
       ]
     },
     {
+      "fullName": "ExpoKit/ExpoKit",
+      "url": "https://github.com/ExpoKit/ExpoKit",
+      "description": "Copy-paste UI components, screens and charts for Expo.",
+      "stars": 152,
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-26T12:21:26Z",
+      "updatedAt": "2026-11-28T15:33:29Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/close-pull-requests.yml",
+          "url": "https://github.com/ExpoKit/ExpoKit/blob/7a26288627a1ed2acfce0cf3fd8bc2f3e3ddaccb/.github/workflows/close-pull-requests.yml"
+        }
+      ]
+    },
+    {
       "fullName": "vellum-dev/vellum",
       "url": "https://github.com/vellum-dev/vellum",
       "description": "A package management system and repository tailored specifically for reMarkable tablets.",
@@ -1827,23 +1827,6 @@
         {
           "path": ".github/workflows/cleanup-testing-repo.yml",
           "url": "https://github.com/vellum-dev/vellum/blob/6f630d085f6b1e3779413cfd9dc838f02e5af896/.github/workflows/cleanup-testing-repo.yml"
-        }
-      ]
-    },
-    {
-      "fullName": "ExpoKit/ExpoKit",
-      "url": "https://github.com/ExpoKit/ExpoKit",
-      "description": "Copy-paste UI components, screens and charts for Expo.",
-      "stars": 151,
-      "language": "TypeScript",
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-26T12:21:26Z",
-      "updatedAt": "2026-11-27T17:03:11Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/close-pull-requests.yml",
-          "url": "https://github.com/ExpoKit/ExpoKit/blob/7a26288627a1ed2acfce0cf3fd8bc2f3e3ddaccb/.github/workflows/close-pull-requests.yml"
         }
       ]
     },
@@ -1905,13 +1888,13 @@
       "stars": 141,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:01:42Z",
+      "pushedAt": "2026-11-28T09:17:40Z",
       "updatedAt": "2026-11-18T02:44:38Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/ai-review-cleanup.yml",
-          "url": "https://github.com/hw-native-sys/pypto/blob/9461787bafa74c601d62acfd468f2d2defe44db1/.github/workflows/ai-review-cleanup.yml"
+          "url": "https://github.com/hw-native-sys/pypto/blob/cb8de0ecc7bc2175e00150d577924cc469f1aba8/.github/workflows/ai-review-cleanup.yml"
         }
       ]
     },
@@ -1922,7 +1905,7 @@
       "stars": 137,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:45:18Z",
+      "pushedAt": "2026-11-28T08:31:14Z",
       "updatedAt": "2026-11-26T03:35:46Z",
       "fork": false,
       "files": [
@@ -1939,13 +1922,13 @@
       "stars": 136,
       "language": "Go",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-27T10:44:24Z",
+      "pushedAt": "2026-11-28T14:12:32Z",
       "updatedAt": "2026-11-12T21:58:57Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/test.yml",
-          "url": "https://github.com/netgroup-polito/CrownLabs/blob/f6083d6f09215470aa14a8d374416d9cef3a5c10/.github/workflows/test.yml"
+          "url": "https://github.com/netgroup-polito/CrownLabs/blob/4ce40641111922fd445581bf1ee474f0fe36cb47/.github/workflows/test.yml"
         }
       ]
     },
@@ -2120,6 +2103,23 @@
       ]
     },
     {
+      "fullName": "songyb111-gachon/codex-auto-resume-windows",
+      "url": "https://github.com/songyb111-gachon/codex-auto-resume-windows",
+      "description": "Automatically resume the exact same conversation in the Codex desktop app on Windows after usage-limit resets, rate limits, or temporary failures.",
+      "stars": 110,
+      "language": "Python",
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-28T11:20:13Z",
+      "updatedAt": "2026-11-28T10:29:24Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/community-report.yml",
+          "url": "https://github.com/songyb111-gachon/codex-auto-resume-windows/blob/b919fb75916f940c1650ca592a2a76cb4224e3be/.github/workflows/community-report.yml"
+        }
+      ]
+    },
+    {
       "fullName": "AppertaFoundation/openeyes",
       "url": "https://github.com/AppertaFoundation/openeyes",
       "description": "An Open Source electronic patient record system. This is the Gold Master \"Community Edition\" release. Please note that this could be up to 3 months behind the latest development tip. If you are interested in being involved with latest developments, please email openeyes@apperta.org or visit",
@@ -2133,23 +2133,6 @@
         {
           "path": ".github/workflows/merge-conflict.disable",
           "url": "https://github.com/AppertaFoundation/openeyes/blob/afd83db7c98c98166d3c8c1ef0854c661be57d3d/.github/workflows/merge-conflict.disable"
-        }
-      ]
-    },
-    {
-      "fullName": "songyb111-gachon/codex-auto-resume-windows",
-      "url": "https://github.com/songyb111-gachon/codex-auto-resume-windows",
-      "description": "Automatically resume the exact same conversation in the Codex desktop app on Windows after usage-limit resets, rate limits, or temporary failures.",
-      "stars": 109,
-      "language": "Python",
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-28T01:59:32Z",
-      "updatedAt": "2026-11-28T00:51:36Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/community-report.yml",
-          "url": "https://github.com/songyb111-gachon/codex-auto-resume-windows/blob/b919fb75916f940c1650ca592a2a76cb4224e3be/.github/workflows/community-report.yml"
         }
       ]
     },
@@ -2347,7 +2330,7 @@
       "stars": 89,
       "language": "Go",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T16:57:54Z",
+      "pushedAt": "2026-11-28T13:06:07Z",
       "updatedAt": "2026-11-18T02:03:44Z",
       "fork": false,
       "files": [
@@ -2449,13 +2432,17 @@
       "stars": 66,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-21T11:44:05Z",
+      "pushedAt": "2026-11-28T19:49:43Z",
       "updatedAt": "2026-11-21T07:00:58Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/evals.yml",
           "url": "https://github.com/georgevibing/conch-agent/blob/e4fd25a90fa822f30244340cfb4193309d175100/.github/workflows/evals.yml"
+        },
+        {
+          "path": ".github/workflows/evals.yml",
+          "url": "https://github.com/georgevibing/conch-agent/blob/be81f9d5936c4567fa6e8c9e09abcfd8a41e8728/.github/workflows/evals.yml"
         }
       ]
     },
@@ -2568,7 +2555,7 @@
       "stars": 59,
       "language": "DM",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-28T02:00:14Z",
+      "pushedAt": "2026-11-28T08:28:57Z",
       "updatedAt": "2026-11-07T15:41:08Z",
       "fork": false,
       "files": [
@@ -2602,13 +2589,13 @@
       "stars": 56,
       "language": "C#",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-27T19:35:19Z",
+      "pushedAt": "2026-11-28T17:33:26Z",
       "updatedAt": "2026-11-12T16:01:19Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/labeler-untriaged.off",
-          "url": "https://github.com/AdventureTimeSS14/space_station_ADT/blob/8310f8ad62b687f7e1f7f9009b2a2422f3c22b0a/.github/workflows/labeler-untriaged.off"
+          "url": "https://github.com/AdventureTimeSS14/space_station_ADT/blob/0f24b0bebe96ccf2028755c99264c5c7176c898f/.github/workflows/labeler-untriaged.off"
         }
       ]
     },
@@ -2721,13 +2708,13 @@
       "stars": 48,
       "language": "Lean",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T05:07:31Z",
+      "pushedAt": "2026-11-28T08:00:29Z",
       "updatedAt": "2026-11-25T04:55:41Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pr-decompose-guard.yml",
-          "url": "https://github.com/agenticsnz/unsorry/blob/7df5dc9ccd1084e292b7ec7eac91584350248161/.github/workflows/pr-decompose-guard.yml"
+          "url": "https://github.com/agenticsnz/unsorry/blob/5be382716ed6bc44b30a4fd3ffcb381f4ac94618/.github/workflows/pr-decompose-guard.yml"
         }
       ]
     },
@@ -2755,7 +2742,7 @@
       "stars": 46,
       "language": "Jupyter Notebook",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-24T18:47:57Z",
+      "pushedAt": "2026-11-28T17:24:31Z",
       "updatedAt": "2026-11-10T05:40:56Z",
       "fork": false,
       "files": [
@@ -2772,30 +2759,13 @@
       "stars": 46,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T16:00:21Z",
+      "pushedAt": "2026-11-28T10:38:08Z",
       "updatedAt": "2026-10-29T09:40:15Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
-          "url": "https://github.com/mind-inria/hidimstat/blob/6d3bd702bf465de3ddbc3210e43bb191dcd5c576/.github/workflows/ci.yml"
-        }
-      ]
-    },
-    {
-      "fullName": "liwusen/FaustBot-llm-vtuber",
-      "url": "https://github.com/liwusen/FaustBot-llm-vtuber",
-      "description": "FaustBot 是一个 AI 驱动的 Vtuber / 桌面伙伴。",
-      "stars": 45,
-      "language": "Python",
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-15T03:31:17Z",
-      "updatedAt": "2026-10-29T13:23:40Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/close-invalid-pr.yml",
-          "url": "https://github.com/liwusen/FaustBot-llm-vtuber/blob/57af1829f2b34148bbc7990201b8a4c12128cb33/.github/workflows/close-invalid-pr.yml"
+          "url": "https://github.com/mind-inria/hidimstat/blob/7f1f90f014bc062d04279154cfb9cacef988fc41/.github/workflows/ci.yml"
         }
       ]
     },
@@ -2925,13 +2895,13 @@
       "stars": 38,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:33:28Z",
+      "pushedAt": "2026-11-28T16:54:41Z",
       "updatedAt": "2026-11-28T07:19:03Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/renovate.yaml",
-          "url": "https://github.com/flirtual/flirtual/blob/683fe6122895216cbe50773f5b337d1ba19d128a/.github/workflows/renovate.yaml"
+          "url": "https://github.com/flirtual/flirtual/blob/85edd5a291ec0422326173e006128b8d4e97ab3c/.github/workflows/renovate.yaml"
         }
       ]
     },
@@ -2942,13 +2912,13 @@
       "stars": 35,
       "language": "Rust",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:44:55Z",
+      "pushedAt": "2026-11-28T12:00:51Z",
       "updatedAt": "2026-11-24T18:45:10Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/dependabot-action-inputs.yml",
-          "url": "https://github.com/telekom/sutura/blob/db405c9b7b089894d1d24a87fc6f7755d72f6480/.github/workflows/dependabot-action-inputs.yml"
+          "url": "https://github.com/telekom/sutura/blob/718fcb1bd6f6b6643c810cf0b27056df3c518b05/.github/workflows/dependabot-action-inputs.yml"
         }
       ]
     },
@@ -2959,13 +2929,13 @@
       "stars": 34,
       "language": "Java",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T06:56:19Z",
+      "pushedAt": "2026-11-28T15:03:34Z",
       "updatedAt": "2026-11-24T06:30:26Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/backport.yml",
-          "url": "https://github.com/crysound/OpenTest/blob/152a0c97356c969d37c32f718954c49f5d61a33c/.github/workflows/backport.yml"
+          "url": "https://github.com/crysound/OpenTest/blob/45f48e01c9431e27227b8af5d6f5fa1cf676ccc1/.github/workflows/backport.yml"
         }
       ]
     },
@@ -3038,6 +3008,23 @@
       ]
     },
     {
+      "fullName": "Hikyo-Org/Hikyo",
+      "url": "https://github.com/Hikyo-Org/Hikyo",
+      "description": "Fully open-source, self-hosted control plane for validated secrets and configuration across environments.",
+      "stars": 29,
+      "language": "Go",
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-28T18:57:22Z",
+      "updatedAt": "2026-11-28T08:27:34Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/ci-queue-gate.yml",
+          "url": "https://github.com/Hikyo-Org/Hikyo/blob/209a44e476be70040a0010bc66d5f435f3ba312d/.github/workflows/ci-queue-gate.yml"
+        }
+      ]
+    },
+    {
       "fullName": "VaultaFoundation/grant-framework",
       "url": "https://github.com/VaultaFoundation/grant-framework",
       "description": "Grant Framework Guidelines, Process, Application",
@@ -3061,13 +3048,13 @@
       "stars": 28,
       "language": "TypeScript",
       "defaultBranch": "wormeyman-space-age-support",
-      "pushedAt": "2026-11-28T07:47:50Z",
+      "pushedAt": "2026-11-28T20:10:59Z",
       "updatedAt": "2026-11-15T16:29:13Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/claude-code-review.yml",
-          "url": "https://github.com/FactoryGameFan/factorio-blueprint-editor/blob/ac9c80370c1fe9a88b07722c8849569ca7ea9727/.github/workflows/claude-code-review.yml"
+          "url": "https://github.com/FactoryGameFan/factorio-blueprint-editor/blob/289f1dc12f3da275648ae1b59d772515c5662ede/.github/workflows/claude-code-review.yml"
         }
       ]
     },
@@ -3085,23 +3072,6 @@
         {
           "path": ".github/workflows/codeowner_reviews.yml",
           "url": "https://github.com/Fluffy-Frontier/FluffySTG/blob/a5a4ff6726e6a309380a17a73f1a4c2c49b5ee16/.github/workflows/codeowner_reviews.yml"
-        }
-      ]
-    },
-    {
-      "fullName": "Hikyo-Org/Hikyo",
-      "url": "https://github.com/Hikyo-Org/Hikyo",
-      "description": "Fully open-source, self-hosted control plane for validated secrets and configuration across environments.",
-      "stars": 28,
-      "language": "Go",
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:41:12Z",
-      "updatedAt": "2026-11-11T00:38:01Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/ci-queue-gate.yml",
-          "url": "https://github.com/Hikyo-Org/Hikyo/blob/209a44e476be70040a0010bc66d5f435f3ba312d/.github/workflows/ci-queue-gate.yml"
         }
       ]
     },
@@ -3129,13 +3099,13 @@
       "stars": 26,
       "language": "Groovy",
       "defaultBranch": "main",
-      "pushedAt": "2026-10-27T10:07:50Z",
+      "pushedAt": "2026-11-28T12:04:10Z",
       "updatedAt": "2026-11-06T12:56:48Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/labeler.yml",
-          "url": "https://github.com/GregTechLite/GregTech-Lite-Modpack/blob/afeeb45e30e9bfdd18f36be77ac5705f0c986b3f/.github/workflows/labeler.yml"
+          "url": "https://github.com/GregTechLite/GregTech-Lite-Modpack/blob/8e71929065dcaa3f4d4bd1e3f031e5d1e38a2e28/.github/workflows/labeler.yml"
         }
       ]
     },
@@ -3378,23 +3348,6 @@
       ]
     },
     {
-      "fullName": "tinkerologie/ha-wattpilot",
-      "url": "https://github.com/tinkerologie/ha-wattpilot",
-      "description": "Home Assistant custom integration to monitor and control Fronius Wattpilot EV chargers",
-      "stars": 17,
-      "language": "Python",
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-27T04:47:27Z",
-      "updatedAt": "2026-11-17T03:54:22Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/pr-conflicts.yml",
-          "url": "https://github.com/tinkerologie/ha-wattpilot/blob/fd8067f665f2dbe4774dbf6fe31345cb71f98dd4/.github/workflows/pr-conflicts.yml"
-        }
-      ]
-    },
-    {
       "fullName": "simpleclub/design_tokens_builder",
       "url": "https://github.com/simpleclub/design_tokens_builder",
       "description": "Package for generating Flutter ThemeData from Figma design tokens using BuildRunner.",
@@ -3408,6 +3361,23 @@
         {
           "path": ".github/workflows/pana.yml",
           "url": "https://github.com/simpleclub/design_tokens_builder/blob/c0ace43159d41e1f48d4ea779b727ab562959389/.github/workflows/pana.yml"
+        }
+      ]
+    },
+    {
+      "fullName": "tinkerologie/ha-wattpilot",
+      "url": "https://github.com/tinkerologie/ha-wattpilot",
+      "description": "Home Assistant custom integration to monitor and control Fronius Wattpilot EV chargers",
+      "stars": 16,
+      "language": "Python",
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-27T04:47:27Z",
+      "updatedAt": "2026-11-28T11:49:33Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/pr-conflicts.yml",
+          "url": "https://github.com/tinkerologie/ha-wattpilot/blob/fd8067f665f2dbe4774dbf6fe31345cb71f98dd4/.github/workflows/pr-conflicts.yml"
         }
       ]
     },
@@ -3469,13 +3439,13 @@
       "stars": 15,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T01:49:27Z",
+      "pushedAt": "2026-11-28T13:50:59Z",
       "updatedAt": "2026-11-05T23:45:20Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/cancel-on-pr-close.yml",
-          "url": "https://github.com/ggts-sh/ggts/blob/40179fb1832f05a3ff256bb18c7d9e91d74771b0/.github/workflows/cancel-on-pr-close.yml"
+          "url": "https://github.com/ggts-sh/ggts/blob/1c1363db0ae05741a11f0f1573b93ee016a99da6/.github/workflows/cancel-on-pr-close.yml"
         }
       ]
     },
@@ -3537,13 +3507,13 @@
       "stars": 14,
       "language": "DM",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-28T05:49:20Z",
+      "pushedAt": "2026-11-28T11:50:19Z",
       "updatedAt": "2026-11-18T08:28:24Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/codeowner_reviews.yml",
-          "url": "https://github.com/OculisStation/OculisStation/blob/4215cdb7d9a5e4a4cbb47b4fa984d715c6b8f12f/.github/workflows/codeowner_reviews.yml"
+          "url": "https://github.com/OculisStation/OculisStation/blob/4674186d3b04585e783634d0559c8a73bb1c2113/.github/workflows/codeowner_reviews.yml"
         }
       ]
     },
@@ -3605,7 +3575,7 @@
       "stars": 14,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T05:32:37Z",
+      "pushedAt": "2026-11-28T16:59:32Z",
       "updatedAt": "2026-11-26T15:00:34Z",
       "fork": false,
       "files": [
@@ -3775,13 +3745,13 @@
       "stars": 10,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:19:07Z",
+      "pushedAt": "2026-11-28T20:08:39Z",
       "updatedAt": "2026-11-19T22:00:18Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pr-size.yml",
-          "url": "https://github.com/dbalders/TritonAI-Harness/blob/f41e7efe97c464a9f920fbe56c52d0a266297ab1/.github/workflows/pr-size.yml"
+          "url": "https://github.com/dbalders/TritonAI-Harness/blob/a7d2149fdc73e0719b95a57e468bf1470f86838e/.github/workflows/pr-size.yml"
         }
       ]
     },
@@ -3843,7 +3813,7 @@
       "stars": 9,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T06:54:54Z",
+      "pushedAt": "2026-11-28T18:48:29Z",
       "updatedAt": "2026-11-14T16:19:40Z",
       "fork": false,
       "files": [
@@ -4081,13 +4051,13 @@
       "stars": 7,
       "language": "C++",
       "defaultBranch": "develop",
-      "pushedAt": "2026-11-27T09:16:18Z",
+      "pushedAt": "2026-11-28T11:41:12Z",
       "updatedAt": "2026-11-06T01:34:59Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
-          "url": "https://github.com/HYGON-AI/flash-train/blob/0fc7f1f71e513cb6ae50b4bb0bc8afad0bdb60ee/.github/workflows/ci.yml"
+          "url": "https://github.com/HYGON-AI/flash-train/blob/aef12529e5c838deab54b3e9013c17cb8486c88c/.github/workflows/ci.yml"
         }
       ]
     },
@@ -4336,13 +4306,13 @@
       "stars": 5,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:20:50Z",
+      "pushedAt": "2026-11-28T07:50:47Z",
       "updatedAt": "2026-11-23T17:16:07Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/cla.yml",
-          "url": "https://github.com/ficushq/ficus/blob/1d1553ceaba5defdc6ea5c6fcc6e729ff1a696ab/.github/workflows/cla.yml"
+          "url": "https://github.com/ficushq/ficus/blob/74ef3f9093fc2fea4c75d53be1350b38ac664bff/.github/workflows/cla.yml"
         }
       ]
     },
@@ -4438,7 +4408,7 @@
       "stars": 5,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T10:00:54Z",
+      "pushedAt": "2026-11-28T09:18:41Z",
       "updatedAt": "2026-10-29T20:52:50Z",
       "fork": false,
       "files": [
@@ -4574,13 +4544,13 @@
       "stars": 4,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:46:34Z",
+      "pushedAt": "2026-11-28T10:41:30Z",
       "updatedAt": "2026-11-12T11:48:59Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/variance.yml",
-          "url": "https://github.com/Variance-Authority/variance-authority/blob/492525acb95ed564e8f0d96831f6cd9c505f3d0e/.github/workflows/variance.yml"
+          "url": "https://github.com/Variance-Authority/variance-authority/blob/a01eec61cd4d41d8ffd14d90c140f445204222c1/.github/workflows/variance.yml"
         }
       ]
     },
@@ -4659,13 +4629,13 @@
       "stars": 3,
       "language": "Go Template",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:41:13Z",
+      "pushedAt": "2026-11-28T17:28:36Z",
       "updatedAt": "2026-11-12T16:15:55Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/labeler.yaml",
-          "url": "https://github.com/elcattivo66/home-ops/blob/3c4fe3b95d04bf0665a0fd18f9a455af0ea43474/.github/workflows/labeler.yaml"
+          "url": "https://github.com/elcattivo66/home-ops/blob/ee1ccf8a550bf38eaf2a4e8893de4757de235eda/.github/workflows/labeler.yaml"
         }
       ]
     },
@@ -4708,15 +4678,15 @@
       "url": "https://github.com/harish2k01/homelab-ops",
       "description": "Contains configurations for the apps running inside the Kubernetes Cluster in my Homelab",
       "stars": 3,
-      "language": "Go Template",
+      "language": "Shell",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T06:39:31Z",
-      "updatedAt": "2026-11-11T20:47:48Z",
+      "pushedAt": "2026-11-28T18:42:26Z",
+      "updatedAt": "2026-11-28T18:06:03Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/gitops-pr-preview.yaml",
-          "url": "https://github.com/harish2k01/homelab-ops/blob/d5b086a26a559249171341f29c6142e939918728/.github/workflows/gitops-pr-preview.yaml"
+          "url": "https://github.com/harish2k01/homelab-ops/blob/3f42eae0b8f53fb88eccf0f7fd4f55d21a37dbc3/.github/workflows/gitops-pr-preview.yaml"
         }
       ]
     },
@@ -4778,13 +4748,13 @@
       "stars": 3,
       "language": "JavaScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T11:17:38Z",
+      "pushedAt": "2026-11-28T10:01:34Z",
       "updatedAt": "2026-11-12T11:12:25Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/action-pins-source.yml",
-          "url": "https://github.com/mento-protocol/frontend-monorepo/blob/ab522416cbda8aa3fff3dd070e1e8de6f17ae0b9/.github/workflows/action-pins-source.yml"
+          "url": "https://github.com/mento-protocol/frontend-monorepo/blob/76dd425f7175ec3bb165e5b5df762c85441af159/.github/workflows/action-pins-source.yml"
         }
       ]
     },
@@ -4914,13 +4884,13 @@
       "stars": 3,
       "language": "Python",
       "defaultBranch": "master",
-      "pushedAt": "2026-11-28T07:48:44Z",
+      "pushedAt": "2026-11-28T20:11:55Z",
       "updatedAt": "2026-11-25T09:43:19Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/repo-tracking-collect.yml",
-          "url": "https://github.com/timerloggedout-spec/termux-monorepo/blob/ab97002a84d03315c3191bffc1322e3026eb04bd/.github/workflows/repo-tracking-collect.yml"
+          "url": "https://github.com/timerloggedout-spec/termux-monorepo/blob/69e52239c14e5f3d1a254e00dc64e30d0870471b/.github/workflows/repo-tracking-collect.yml"
         }
       ]
     },
@@ -5050,7 +5020,7 @@
       "stars": 2,
       "language": "Go",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T22:23:54Z",
+      "pushedAt": "2026-11-28T16:09:23Z",
       "updatedAt": "2026-11-10T07:29:39Z",
       "fork": false,
       "files": [
@@ -5118,13 +5088,13 @@
       "stars": 2,
       "language": "Go Template",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T17:08:30Z",
+      "pushedAt": "2026-11-28T17:08:01Z",
       "updatedAt": "2026-11-16T15:50:32Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/mercury_bot.yml",
-          "url": "https://github.com/openshift-helm-charts/stage/blob/f5f9eb2155bff091c5796f5863ad6c3a92b016fd/.github/workflows/mercury_bot.yml"
+          "url": "https://github.com/openshift-helm-charts/stage/blob/188fd2720adbb31f368a18245fc16b6a8e189e72/.github/workflows/mercury_bot.yml"
         }
       ]
     },
@@ -5186,13 +5156,13 @@
       "stars": 2,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T02:50:02Z",
+      "pushedAt": "2026-11-28T20:11:49Z",
       "updatedAt": "2026-11-16T13:02:21Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/labeler.yaml",
-          "url": "https://github.com/s0len/solen-ops/blob/802148c73b8cfbd2db9a6aaa726d49c5afb46db4/.github/workflows/labeler.yaml"
+          "url": "https://github.com/s0len/solen-ops/blob/cedde1b9b1e07138f87f9377d5ec9d719ec74fbd/.github/workflows/labeler.yaml"
         }
       ]
     },
@@ -5594,13 +5564,13 @@
       "stars": 1,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T18:14:02Z",
+      "pushedAt": "2026-11-28T15:23:26Z",
       "updatedAt": "2026-11-15T00:11:45Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/cla.yml",
-          "url": "https://github.com/b-town-bit/disc-detective/blob/ead39925b9063ef6ca30375d07decc30b9b39f8e/.github/workflows/cla.yml"
+          "url": "https://github.com/b-town-bit/disc-detective/blob/bc3cecfb47328d561e320c3dd214885e1dbc7d68/.github/workflows/cla.yml"
         }
       ]
     },
@@ -5696,13 +5666,13 @@
       "stars": 1,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T02:17:22Z",
+      "pushedAt": "2026-11-28T20:05:37Z",
       "updatedAt": "2026-11-25T09:25:35Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/dependabot-bun-lock.yml",
-          "url": "https://github.com/danielsimonjr/MathTS/blob/b06833efc60bec94ff1176389a243d3d77836054/.github/workflows/dependabot-bun-lock.yml"
+          "url": "https://github.com/danielsimonjr/MathTS/blob/dede039da5ab7655f0727edadef233dae28d2bca/.github/workflows/dependabot-bun-lock.yml"
         }
       ]
     },
@@ -5771,6 +5741,23 @@
         {
           "path": ".github/workflows/master_pr.yml",
           "url": "https://github.com/ft-transcendece-team/PONG_PONG/blob/853f5d39c27524bcf7a7b8299df9642f97d59ae1/.github/workflows/master_pr.yml"
+        }
+      ]
+    },
+    {
+      "fullName": "GregoireF/ship-it",
+      "url": "https://github.com/GregoireF/ship-it",
+      "description": "You write code, ship-it handles git and GitHub: branches, conventional commits, pull requests, stacks and undo.",
+      "stars": 1,
+      "language": "Go",
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-28T13:30:01Z",
+      "updatedAt": "2026-11-15T16:08:27Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/dependabot-gen.yml",
+          "url": "https://github.com/GregoireF/ship-it/blob/cb5a4d45c6a9dafcb64f69731df4b1691a66ea88/.github/workflows/dependabot-gen.yml"
         }
       ]
     },
@@ -5883,7 +5870,7 @@
       "stars": 1,
       "language": "Rust",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-21T11:44:31Z",
+      "pushedAt": "2026-11-28T11:43:19Z",
       "updatedAt": "2026-11-09T13:37:23Z",
       "fork": false,
       "files": [
@@ -5958,6 +5945,23 @@
         {
           "path": ".github/workflows/pull-build-image.yaml",
           "url": "https://github.com/kyma-project/eventing-auth-manager/blob/b79d5a4529cc2f7a4f52c9cf17e67381abb5a8c4/.github/workflows/pull-build-image.yaml"
+        }
+      ]
+    },
+    {
+      "fullName": "lavalleeale/SubmittyFork",
+      "url": "https://github.com/lavalleeale/SubmittyFork",
+      "description": null,
+      "stars": 1,
+      "language": "PHP",
+      "defaultBranch": "main",
+      "pushedAt": "2026-02-28T05:33:55Z",
+      "updatedAt": "2026-11-28T17:00:08Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/sort_draft_prs.yml",
+          "url": "https://github.com/lavalleeale/SubmittyFork/blob/4c09544a792ed6c472f3bb2d49266b61811d01b8/.github/workflows/sort_draft_prs.yml"
         }
       ]
     },
@@ -6376,7 +6380,7 @@
       "stars": 1,
       "language": "JavaScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T08:04:52Z",
+      "pushedAt": "2026-11-28T07:52:45Z",
       "updatedAt": "2026-11-21T23:31:24Z",
       "fork": false,
       "files": [
@@ -6716,13 +6720,13 @@
       "stars": 0,
       "language": "MDX",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:46:01Z",
+      "pushedAt": "2026-11-28T17:01:39Z",
       "updatedAt": "2026-11-12T15:10:51Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/thin-content-expander.yml",
-          "url": "https://github.com/Ansygroup/ai-blog/blob/46912504f6f2dd4755eddb69b271151f429464a7/.github/workflows/thin-content-expander.yml"
+          "url": "https://github.com/Ansygroup/ai-blog/blob/f903d7bc6d00122dcee59ab84e240fc9fc8636a9/.github/workflows/thin-content-expander.yml"
         }
       ]
     },
@@ -6767,30 +6771,13 @@
       "stars": 0,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T11:49:37Z",
+      "pushedAt": "2026-11-28T13:27:27Z",
       "updatedAt": "2026-10-08T06:27:52Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/agent-contract-format-gate.yml",
-          "url": "https://github.com/APGI-cmy/maturion-isms/blob/be838d4b29b5764abc47f81948e40019b18dc83b/.github/workflows/agent-contract-format-gate.yml"
-        }
-      ]
-    },
-    {
-      "fullName": "Aptix-Bio/Iris-Headers",
-      "url": "https://github.com/Aptix-Bio/Iris-Headers",
-      "description": null,
-      "stars": 0,
-      "language": "C++",
-      "defaultBranch": "main",
-      "pushedAt": "2026-11-28T03:43:20Z",
-      "updatedAt": "2026-11-13T01:07:03Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/review.yml",
-          "url": "https://github.com/Aptix-Bio/Iris-Headers/blob/fb73e7de4636d79a45e1d985fa2862f3e1394a88/.github/workflows/review.yml"
+          "url": "https://github.com/APGI-cmy/maturion-isms/blob/819d6de3a095e31010b4600ae5978d9cf4c72772/.github/workflows/agent-contract-format-gate.yml"
         }
       ]
     },
@@ -6852,13 +6839,13 @@
       "stars": 0,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T07:35:39Z",
+      "pushedAt": "2026-11-28T08:01:24Z",
       "updatedAt": "2026-11-07T02:47:36Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/pr-title.yml",
-          "url": "https://github.com/atrinik/playtester/blob/9b4c2e96705e14366dfe3a284df6dc3c6da0af64/.github/workflows/pr-title.yml"
+          "url": "https://github.com/atrinik/playtester/blob/522305f2f3e44f96cbc774529588d4f2e0b83e53/.github/workflows/pr-title.yml"
         }
       ]
     },
@@ -7566,7 +7553,7 @@
       "stars": 0,
       "language": "Python",
       "defaultBranch": "develop",
-      "pushedAt": "2026-11-27T02:47:46Z",
+      "pushedAt": "2026-11-28T08:05:30Z",
       "updatedAt": "2026-11-06T15:34:27Z",
       "fork": false,
       "files": [
@@ -7675,6 +7662,23 @@
         {
           "path": ".github/workflows/ci.yml",
           "url": "https://github.com/hanghae-plus/front_3rd_chapter1-3/blob/1cfba4134c44af8f1d70b9a1c1f90b6a61967b40/.github/workflows/ci.yml"
+        }
+      ]
+    },
+    {
+      "fullName": "hanifmusa96/dbt-lineage-studio",
+      "url": "https://github.com/hanifmusa96/dbt-lineage-studio",
+      "description": "Local dbt lineage explorer — visualize manifest.json & catalog.json as an interactive React Flow graph with foldable nodes.",
+      "stars": 0,
+      "language": "TypeScript",
+      "defaultBranch": "main",
+      "pushedAt": "2026-11-28T14:56:23Z",
+      "updatedAt": "2026-11-27T09:54:54Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/dependabot-auto-merge.yml",
+          "url": "https://github.com/hanifmusa96/dbt-lineage-studio/blob/812d2a54c63ae4984bee2858c278f6bba11344cc/.github/workflows/dependabot-auto-merge.yml"
         }
       ]
     },
@@ -7906,13 +7910,13 @@
       "stars": 0,
       "language": "YAML",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T04:47:29Z",
+      "pushedAt": "2026-11-28T17:27:01Z",
       "updatedAt": "2026-11-08T13:36:34Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/labeler.yaml",
-          "url": "https://github.com/jsenecal/vrtx-cluster/blob/d4742414e06960bc38d4828169701c5838e3362a/.github/workflows/labeler.yaml"
+          "url": "https://github.com/jsenecal/vrtx-cluster/blob/d4cfa04d3cd3d76becfe91723c83ade8b7aa3634/.github/workflows/labeler.yaml"
         }
       ]
     },
@@ -8168,23 +8172,6 @@
         {
           "path": ".github/workflows/pull_request.yaml",
           "url": "https://github.com/LaPingvino/matrix-js-sdk/blob/d466a1c3e2227190dec9e932441af5c9c76c7b4d/.github/workflows/pull_request.yaml"
-        }
-      ]
-    },
-    {
-      "fullName": "lavalleeale/SubmittyFork",
-      "url": "https://github.com/lavalleeale/SubmittyFork",
-      "description": null,
-      "stars": 0,
-      "language": "PHP",
-      "defaultBranch": "main",
-      "pushedAt": "2026-02-28T05:33:55Z",
-      "updatedAt": "2025-06-16T20:35:24Z",
-      "fork": false,
-      "files": [
-        {
-          "path": ".github/workflows/sort_draft_prs.yml",
-          "url": "https://github.com/lavalleeale/SubmittyFork/blob/4c09544a792ed6c472f3bb2d49266b61811d01b8/.github/workflows/sort_draft_prs.yml"
         }
       ]
     },
@@ -8518,7 +8505,7 @@
       "stars": 0,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-07T17:14:55Z",
+      "pushedAt": "2026-11-28T17:14:55Z",
       "updatedAt": "2026-10-05T15:00:41Z",
       "fork": false,
       "files": [
@@ -8535,13 +8522,13 @@
       "stars": 0,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-27T19:20:11Z",
+      "pushedAt": "2026-11-28T15:02:29Z",
       "updatedAt": "2026-11-19T14:10:30Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/deploy.yml",
-          "url": "https://github.com/Mircoguidetti/fenvix-app/blob/50d7fd9578ebaa6f74c0b0564896afee124ac8b9/.github/workflows/deploy.yml"
+          "url": "https://github.com/Mircoguidetti/fenvix-app/blob/1542d564ddc6c1deb2522d585b999e098506954a/.github/workflows/deploy.yml"
         }
       ]
     },
@@ -9219,13 +9206,13 @@
       "stars": 0,
       "language": "Python",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-28T06:25:13Z",
+      "pushedAt": "2026-11-28T08:53:06Z",
       "updatedAt": "2026-09-02T11:58:34Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/cla.yml",
-          "url": "https://github.com/scitex-ai/scitex-template/blob/2b9f4754e7ba700efa90a3136ddcc287d4d5e2f9/.github/workflows/cla.yml"
+          "url": "https://github.com/scitex-ai/scitex-template/blob/6dcaff942c46d11038973fd72b4721161b3b9271/.github/workflows/cla.yml"
         }
       ]
     },
@@ -9978,6 +9965,23 @@
       ]
     },
     {
+      "fullName": "wheelnext/mockhouse",
+      "url": "https://github.com/wheelnext/mockhouse",
+      "description": "MockHouse",
+      "stars": 0,
+      "language": "HTML",
+      "defaultBranch": "main",
+      "pushedAt": "2025-10-17T18:11:12Z",
+      "updatedAt": "2025-10-17T18:11:15Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/whlnext_project_management.yml",
+          "url": "https://github.com/wheelnext/mockhouse/blob/f25e9fb28484361c355c2c1eeef3ea3733dccf5b/.github/workflows/whlnext_project_management.yml"
+        }
+      ]
+    },
+    {
       "fullName": "wheelnext/mockpip",
       "url": "https://github.com/wheelnext/mockpip",
       "description": null,
@@ -9991,6 +9995,40 @@
         {
           "path": ".github/workflows/whlnext_project_management.yml",
           "url": "https://github.com/wheelnext/mockpip/blob/dd3ab149b409fb214564fca874d4ee437cc190ad/.github/workflows/whlnext_project_management.yml"
+        }
+      ]
+    },
+    {
+      "fullName": "wheelnext/provider_fictional_tech",
+      "url": "https://github.com/wheelnext/provider_fictional_tech",
+      "description": null,
+      "stars": 0,
+      "language": "Makefile",
+      "defaultBranch": "main",
+      "pushedAt": "2025-06-03T20:27:42Z",
+      "updatedAt": "2025-05-12T17:17:43Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/whlnext_project_management.yml",
+          "url": "https://github.com/wheelnext/provider_fictional_tech/blob/be90838ba572149541494f7fdea073abc8adc6d4/.github/workflows/whlnext_project_management.yml"
+        }
+      ]
+    },
+    {
+      "fullName": "wheelnext/repo-data-test",
+      "url": "https://github.com/wheelnext/repo-data-test",
+      "description": "A minimal experiment in hosting variant content and resolving packages with pip",
+      "stars": 0,
+      "language": null,
+      "defaultBranch": "main",
+      "pushedAt": "2025-03-04T17:27:17Z",
+      "updatedAt": "2025-03-04T17:27:21Z",
+      "fork": false,
+      "files": [
+        {
+          "path": ".github/workflows/whlnext_project_management.yml",
+          "url": "https://github.com/wheelnext/repo-data-test/blob/be0f650be467d87e71aa1b32056d8bc4fe98c7d9/.github/workflows/whlnext_project_management.yml"
         }
       ]
     },
@@ -10052,7 +10090,7 @@
       "stars": 0,
       "language": "TypeScript",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-14T12:24:03Z",
+      "pushedAt": "2026-11-28T12:23:47Z",
       "updatedAt": "2026-11-04T09:41:26Z",
       "fork": false,
       "files": [
@@ -10103,7 +10141,7 @@
       "stars": 0,
       "language": "HTML",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-23T07:47:50Z",
+      "pushedAt": "2026-11-28T10:31:49Z",
       "updatedAt": "2026-11-09T05:28:14Z",
       "fork": false,
       "files": [
@@ -10120,13 +10158,13 @@
       "stars": 0,
       "language": "C#",
       "defaultBranch": "main",
-      "pushedAt": "2026-11-25T20:13:19Z",
+      "pushedAt": "2026-11-28T19:35:19Z",
       "updatedAt": "2026-11-12T21:38:48Z",
       "fork": false,
       "files": [
         {
           "path": ".github/workflows/dotnet-ci.yml",
-          "url": "https://github.com/Yvahajatiana/counterparty-risk/blob/eee03123c260fb3b30100dfb124c8865ac02f319/.github/workflows/dotnet-ci.yml"
+          "url": "https://github.com/Yvahajatiana/counterparty-risk/blob/867960545a84a0bea9c4830f576f6b64f71233a0/.github/workflows/dotnet-ci.yml"
         }
       ]
     },
