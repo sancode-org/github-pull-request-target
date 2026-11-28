@@ -291,7 +291,7 @@ function PullRequestTargetPage() {
               <Sparkles className="mr-1 h-3.5 w-3.5" /> GitHub Actions security discovery
             </Badge>
             <div className="space-y-4">
-              <h1 className="max-w-5xl text-balance text-3xl font-semibold leading-tight tracking-tight text-white sm:text-6xl lg:text-7xl">
+              <h1 className="max-w-5xl text-balance wrap-break-word text-3xl font-semibold leading-tight tracking-tight text-white sm:text-6xl lg:text-5xl xl:text-7xl">
                 Repositories using{' '}
                 <span className="block bg-gradient-to-r from-cyan-200 via-blue-200 to-violet-200 bg-clip-text text-transparent sm:inline">
                   pull_request_target
@@ -306,7 +306,7 @@ function PullRequestTargetPage() {
             <div className="flex flex-wrap gap-3">
               <Button asChild className="rounded-full bg-white text-slate-950 hover:bg-slate-200">
                 <a
-                  href="https://github.com/conao3/pages-github-pull-request-target"
+                  href="https://github.com/sancode-org/github-pull-request-target"
                   target="_blank"
                   rel="noreferrer"
                 >
