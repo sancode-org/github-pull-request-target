@@ -10,7 +10,7 @@ runs:
         github_access_token: ${{ github.token }}
 
     - name: Setup Cachix (numtide)
-      uses: cachix/cachix-action@v17
+      uses: cachix/cachix-action@v18
       with:
         name: numtide
         authToken: ''
