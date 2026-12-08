@@ -46,6 +46,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
         with:
+          fetch-depth: 0
           token: ${{ github.token }}
       - uses: $/.github/actions/setup-nix
       - name: Generate static data
@@ -66,4 +67,5 @@ jobs:
           git add public/data/repositories.json
           git commit -m "chore: update repository index"
           git push
+          git push origin HEAD:refs/heads/deploy
           EOF
